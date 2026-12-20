@@ -12,3 +12,13 @@ class ParseError:
     line_number: int
     content: str
     token_name: str = TokenName.PARSE_ERROR.value
+
+    def __str__(self) -> str:
+        """
+        String representation of the parse error.
+
+        Returns:
+            str: Empty string as parse errors do not have a string representation.
+        """
+
+        return ""
