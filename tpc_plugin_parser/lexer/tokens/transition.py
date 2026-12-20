@@ -23,4 +23,4 @@ class Transition:
             str: String representation of the transition token.
         """
 
-        return f"{self.current_state}, `{self.condition}, {self.next_state}"
+        return f"{self.current_state}, {self.condition}, {self.next_state}"
