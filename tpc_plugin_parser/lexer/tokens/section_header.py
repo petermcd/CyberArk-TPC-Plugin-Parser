@@ -22,3 +22,12 @@ class SectionHeader:
             str: Normalised name.
         """
         return self.name.lower()
+
+    def __str__(self) -> str:
+        """
+        String representation of the section header.
+
+        Returns:
+            str: String representation of the section header.
+        """
+        return f"[{self.name}]"

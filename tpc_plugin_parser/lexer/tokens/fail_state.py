@@ -24,3 +24,13 @@ class FailState:
             str: Normalised name.
         """
         return self.name.lower()
+
+    def __str__(self) -> str:
+        """
+        String representation of the fail state.
+
+        Returns:
+            str: String representation of the fail state.
+        """
+
+        return f"{self.name}=FAIL( {self.message}, {self.code} )"

@@ -12,3 +12,12 @@ class Comment:
     line_number: int
     content: str
     token_name: str = TokenName.COMMENT.value
+
+    def __str__(self) -> str:
+        """
+        String representation of the comment.
+
+        Returns:
+            str: String representation of the comment.
+        """
+        return f"{self.content}"
